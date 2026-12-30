@@ -188,7 +188,7 @@
                 title: 'Promesas para 2027',
                 icon: '🌹',
                 body: 'Te prometo celebrar tus sueños, cuidar tu corazón y sostener tu mano. Que nuestro 2027 esté lleno de aventuras y risas.',
-                footer: 'Por mas que haya distacia <3'
+                footer: 'Por mas que haya distancia, siempre juntos 💖'
             },
             deseos: {
                 title: 'Mis deseos para ti',
@@ -289,7 +289,7 @@
         let pointerDownPos = { x: 0, y: 0 };
         let centerGroup = new THREE.Group();
         let morphPoints = null;
-        let morphCount = 6500;
+        let morphCount = 11000;
         let morphTargets = [];
         let morphCurrentPositions = null;
         let morphCurrentColors = null;
@@ -524,8 +524,8 @@
 
             const img = ctx.getImageData(0, 0, width, height).data;
             const pixels = [];
-            for (let y = 0; y < height; y += 2) {
-                for (let x = 0; x < width; x += 2) {
+            for (let y = 0; y < height; y += 3) {
+                for (let x = 0; x < width; x += 3) {
                     const idx = (y * width + x) * 4;
                     const a = img[idx + 3];
                     if (a > 120) {
@@ -608,7 +608,7 @@
             ], '#f472b6', '#fde68a', morphCount, 1280, 512, 24, 11);
 
             const stephTarget = sampleCanvasParticles([
-                { text: 'STEPHANIE', font: '700 136px "Playfair Display", serif', y: 256, glow: 'rgba(253, 224, 71, 0.75)' }
+                { text: 'STEPHANIE', font: '700 128px "Playfair Display", serif', y: 256, glow: 'rgba(253, 224, 71, 0.75)' }
             ], '#f9a8d4', '#fef08a', morphCount, 1280, 512, 25, 11);
 
             morphTargets = [heartTarget, newYearTarget, loveTarget, stephTarget];
